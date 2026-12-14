@@ -102,15 +102,47 @@ export function Envios() {
 export function Cambios() {
   return (
     <div className="max-w-3xl mx-auto px-6 py-32 space-y-8">
-      <h1 className="font-serif text-3xl font-light text-primary border-b border-neutral-light pb-4">Cambios y Devoluciones</h1>
+      <h1 className="font-serif text-3xl font-light text-primary border-b border-neutral-light pb-4">Cambios y devoluciones</h1>
       <div className="text-xs text-primary/80 font-light leading-relaxed space-y-4">
-        <p>Queremos que ames tu scrub caVani. Si la talla no fue la correcta o el ajuste no te convence, dispones de 30 días naturales a partir de la entrega para solicitar un cambio o devolución.</p>
-        
-        <h3 className="font-semibold text-primary uppercase tracking-wider text-[10px] pt-4">Condiciones del Producto</h3>
-        <p>Para ser elegible, las prendas deben estar sin usar, sin lavar, con todas las etiquetas originales y en el empaque original en perfecto estado. No aceptamos devoluciones de prendas personalizadas con bordados de nombres o especialidades.</p>
-        
-        <h3 className="font-semibold text-primary uppercase tracking-wider text-[10px] pt-4">Proceso de Cambio</h3>
-        <p>Para iniciar una solicitud, por favor escribe a soporte@cavani.com indicando tu número de pedido. Te proporcionaremos una guía prepagada para realizar la devolución física.</p>
+        <p>En CAVANI MEDWEAR nos comprometemos a ofrecer productos de calidad y brindar información clara y detallada para garantizar una experiencia de compra satisfactoria.</p>
+
+        <h3 className="font-semibold text-primary uppercase tracking-wider text-[10px] pt-4">1. Política de cambios y devoluciones</h3>
+        <p>Se atenderán las solicitudes de cambios o devoluciones en los siguientes casos:</p>
+        <ul className="list-disc pl-6 space-y-2">
+          <li>Defectos de fabricación.</li>
+          <li>Errores en el envío atribuibles a CAVANI.</li>
+          <li>Productos que no correspondan a las características ofrecidas.</li>
+          <li>Otros supuestos reconocidos por la normativa vigente de protección al consumidor.</li>
+        </ul>
+
+        <h3 className="font-semibold text-primary uppercase tracking-wider text-[10px] pt-4">2. Preferencias personales</h3>
+        <p>No ofrecemos cambios ni devoluciones voluntarias por los siguientes motivos:</p>
+        <ul className="list-disc pl-6 space-y-2">
+          <li>Elección incorrecta de talla, modelo o color por parte del cliente.</li>
+          <li>Cambio de opinión después de la compra.</li>
+          <li>Preferencias personales respecto al tejido, textura, grosor, sensación térmica o ajuste, siempre que el producto corresponda a las características informadas.</li>
+        </ul>
+
+        <h3 className="font-semibold text-primary uppercase tracking-wider text-[10px] pt-4">3. Tallas y características del producto</h3>
+        <p>Cada producto cuenta con una descripción de sus características y materiales. Asimismo, ponemos a disposición de nuestros clientes una guía de tallas para facilitar su elección.</p>
+        <p>Recomendamos revisar detenidamente esta información y resolver cualquier consulta antes de confirmar la compra.</p>
+
+        <h3 className="font-semibold text-primary uppercase tracking-wider text-[10px] pt-4">4. Proceso de solicitud</h3>
+        <p>Para solicitar un cambio o devolución, el cliente deberá comunicarse a través de nuestros canales oficiales de atención, indicando:</p>
+        <ul className="list-disc pl-6 space-y-2">
+          <li>Número de pedido.</li>
+          <li>Motivo de la solicitud.</li>
+          <li>Fotografías del producto, cuando corresponda.</li>
+        </ul>
+        <p>Nuestro equipo evaluará cada caso y brindará la solución correspondiente. Cuando el inconveniente sea atribuible a CAVANI, asumiremos los gastos de envío necesarios.</p>
+
+        <h3 className="font-semibold text-primary uppercase tracking-wider text-[10px] pt-4">5. Promociones y descuentos</h3>
+        <p>Los productos adquiridos en promociones o descuentos están sujetos a esta misma política, sin perjuicio de los derechos reconocidos al consumidor por ley.</p>
+
+        <div className="pt-4 space-y-1">
+          <p>Gracias por confiar en CAVANI MEDWEAR.</p>
+          <p className="font-serif italic text-primary">Made for those who care.</p>
+        </div>
       </div>
     </div>
   );
